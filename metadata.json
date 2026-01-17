@@ -1,0 +1,5 @@
+{
+  "name": "AI Travel Itinerary Planner",
+  "description": "Generate personalized travel itineraries based on your destination, interests, budget, and trip duration. This app uses AI to create a detailed, day-by-day plan including activities, restaurants, and leisure time.",
+  "requestFramePermissions": []
+}
